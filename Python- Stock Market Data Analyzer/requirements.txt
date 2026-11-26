@@ -1,0 +1,12 @@
+
+pandas
+numpy
+yfinance
+matplotlib
+plotly
+streamlit
+fastapi
+uvicorn
+scikit-learn
+python-multipart
+Pillow
